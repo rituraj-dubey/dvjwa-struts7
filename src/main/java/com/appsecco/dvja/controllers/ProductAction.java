@@ -2,8 +2,8 @@ package com.appsecco.dvja.controllers;
 
 import com.appsecco.dvja.models.Product;
 import com.appsecco.dvja.services.ProductService;
-import org.apache.commons.lang.StringUtils;
-import org.apache.commons.lang.builder.ReflectionToStringBuilder;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 
 import java.util.Date;
 import java.util.List;
@@ -19,10 +19,12 @@ public class ProductAction extends BaseController {
         return searchQuery;
     }
 
+    @StrutsParameter
     public void setSearchQuery(String searchQuery) {
         this.searchQuery = searchQuery;
     }
 
+    @StrutsParameter(depth = 1)
     public Product getProduct() {
         return product;
     }
@@ -43,6 +45,7 @@ public class ProductAction extends BaseController {
         return productId;
     }
 
+    @StrutsParameter
     public void setProductId(String productId) {
         this.productId = productId;
     }

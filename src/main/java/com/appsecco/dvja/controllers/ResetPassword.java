@@ -1,7 +1,8 @@
 package com.appsecco.dvja.controllers;
 
 import com.appsecco.dvja.services.UserService;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 
 public class ResetPassword extends BaseController {
 
@@ -23,6 +24,7 @@ public class ResetPassword extends BaseController {
         return login;
     }
 
+    @StrutsParameter
     public void setLogin(String login) {
         this.login = login;
     }
@@ -31,6 +33,7 @@ public class ResetPassword extends BaseController {
         return key;
     }
 
+    @StrutsParameter
     public void setKey(String key) {
         this.key = key;
     }
@@ -39,6 +42,7 @@ public class ResetPassword extends BaseController {
         return password;
     }
 
+    @StrutsParameter
     public void setPassword(String password) {
         this.password = password;
     }
@@ -47,6 +51,7 @@ public class ResetPassword extends BaseController {
         return passwordConfirmation;
     }
 
+    @StrutsParameter
     public void setPasswordConfirmation(String passwordConfirmation) {
         this.passwordConfirmation = passwordConfirmation;
     }

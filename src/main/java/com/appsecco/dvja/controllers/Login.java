@@ -2,7 +2,8 @@ package com.appsecco.dvja.controllers;
 
 import com.appsecco.dvja.models.User;
 import com.appsecco.dvja.services.UserAuthenticationService;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 
 public class Login extends BaseController {
 
@@ -23,6 +24,7 @@ public class Login extends BaseController {
         return login;
     }
 
+    @StrutsParameter
     public void setLogin(String login) {
         this.login = login;
     }
@@ -31,6 +33,7 @@ public class Login extends BaseController {
         return password;
     }
 
+    @StrutsParameter
     public void setPassword(String password) {
         this.password = password;
     }

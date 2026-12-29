@@ -4,13 +4,13 @@ import com.appsecco.dvja.Constant;
 import com.appsecco.dvja.models.User;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
-import com.opensymphony.xwork2.ActionContext;
-import com.opensymphony.xwork2.ActionSupport;
+import org.apache.struts2.ActionContext;
+import org.apache.struts2.ActionSupport;
 import org.apache.struts2.ServletActionContext;
-import org.apache.struts2.interceptor.ServletRequestAware;
-import org.apache.struts2.interceptor.SessionAware;
+import org.apache.struts2.action.ServletRequestAware;
+import org.apache.struts2.action.SessionAware;
 
-import javax.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletRequest;
 import java.io.IOException;
 import java.util.Map;
 
@@ -26,7 +26,7 @@ public class BaseController extends ActionSupport implements ServletRequestAware
     }
 
     @Override
-    public void setSession(Map<String, Object> session) {
+    public void withSession(Map<String, Object> session) {
         this.session = session;
     }
 
@@ -39,7 +39,7 @@ public class BaseController extends ActionSupport implements ServletRequestAware
     }
 
     @Override
-    public void setServletRequest(HttpServletRequest servletRequest) {
+    public void withServletRequest(HttpServletRequest servletRequest) {
         this.servletRequest = servletRequest;
     }
 

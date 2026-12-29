@@ -1,6 +1,7 @@
 package com.appsecco.dvja.controllers;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 
 public class RedirectAction extends BaseController {
 
@@ -10,6 +11,7 @@ public class RedirectAction extends BaseController {
         return url;
     }
 
+    @StrutsParameter
     public void setUrl(String url) {
         this.url = url;
     }

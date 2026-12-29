@@ -1,6 +1,7 @@
 package com.appsecco.dvja.controllers;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -16,6 +17,7 @@ public class DownloadReportAction extends BaseController {
         return filename;
     }
 
+    @StrutsParameter
     public void setFilename(String filename) {
         this.filename = filename;
     }

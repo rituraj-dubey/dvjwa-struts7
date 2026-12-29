@@ -3,9 +3,10 @@ package com.appsecco.dvja.controllers;
 
 import com.appsecco.dvja.models.User;
 import com.appsecco.dvja.services.UserService;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 
-import javax.servlet.http.Cookie;
+import jakarta.servlet.http.Cookie;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -28,6 +29,7 @@ public class ApiAction extends BaseController {
         return login;
     }
 
+    @StrutsParameter
     public void setLogin(String login) {
         this.login = login;
     }

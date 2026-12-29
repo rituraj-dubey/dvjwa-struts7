@@ -1,6 +1,5 @@
 <%@ page contentType="text/html; charset=UTF-8" %>
 <%@ taglib prefix="s" uri="/struts-tags" %>
-<%@ taglib prefix="sb" uri="/struts-bootstrap-tags" %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -39,7 +38,7 @@
             <s:iterator value="products">
             <tr>
                 <td><s:property value="id"/></td>
-                <td><s:property value="name" escape="false"/></td>
+                <td><s:property value="name" escapeHtml="false"/></td>
                 <td><s:property value="code"/></td>
                 <td><s:property value="tags"/></td>
                 <td>

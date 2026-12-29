@@ -1,6 +1,7 @@
 package com.appsecco.dvja.controllers;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -15,6 +16,7 @@ public class PingAction extends BaseController {
         return address;
     }
 
+    @StrutsParameter
     public void setAddress(String address) {
         this.address = address;
     }

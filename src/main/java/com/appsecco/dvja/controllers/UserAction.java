@@ -2,7 +2,8 @@ package com.appsecco.dvja.controllers;
 
 import com.appsecco.dvja.models.User;
 import com.appsecco.dvja.services.UserService;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 
 public class UserAction extends BaseController {
 
@@ -34,6 +35,7 @@ public class UserAction extends BaseController {
         return login;
     }
 
+    @StrutsParameter
     public void setLogin(String login) {
         this.login = login;
     }
@@ -42,6 +44,7 @@ public class UserAction extends BaseController {
         return password;
     }
 
+    @StrutsParameter
     public void setPassword(String password) {
         this.password = password;
     }
@@ -50,6 +53,7 @@ public class UserAction extends BaseController {
         return passwordConfirmation;
     }
 
+    @StrutsParameter
     public void setPasswordConfirmation(String passwordConfirmation) {
         this.passwordConfirmation = passwordConfirmation;
     }
@@ -58,6 +62,7 @@ public class UserAction extends BaseController {
         return userId;
     }
 
+    @StrutsParameter
     public void setUserId(int userId) {
         this.userId = userId;
     }
@@ -66,6 +71,7 @@ public class UserAction extends BaseController {
         return email;
     }
 
+    @StrutsParameter
     public void setEmail(String email) {
         this.email = email;
     }

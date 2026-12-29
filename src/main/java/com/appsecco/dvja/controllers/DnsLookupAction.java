@@ -1,6 +1,7 @@
 package com.appsecco.dvja.controllers;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
+import org.apache.struts2.interceptor.parameter.StrutsParameter;
 import org.apache.struts2.ServletActionContext;
 
 import java.io.IOException;
@@ -14,6 +15,7 @@ public class DnsLookupAction extends BaseController {
         return hostname;
     }
 
+    @StrutsParameter
     public void setHostname(String hostname) {
         this.hostname = hostname;
     }
